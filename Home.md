@@ -11,7 +11,7 @@ Train data
 
 Test data
 
--	[Independent set]() The sequences are provided in fasta format. F
+-	[Independent set]() The sequences are provided in fasta format. 
 
 Source code
 
