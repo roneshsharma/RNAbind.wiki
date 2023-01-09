@@ -7,7 +7,7 @@ RNA-binding proteins (RBPs) bind to the mRNA or non-coding RNAs forming an RNA-p
 ### **DATASETS**
 
 Train and Independent sets
--	[Data]() The sequences are provided in fasta format.
+-	[Data](https://github.com/roneshsharma/RNAbind) The sequences are provided in fasta format.
 
 Source code
 -	[Source code](https://1drv.ms/u/s!AgYzkr19G8BKtvc3egpxVHCf4vzivw?e=3tdHgO)
