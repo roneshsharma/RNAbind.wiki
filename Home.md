@@ -16,5 +16,5 @@ Usage
 
 
 ### **CITATION**
-Sharma R., Chandra N., Tsunoda T., and Sharma A., [RNAbind: Prediction of RNA-binding protein using evolutionary, syntactical and physicochemical attributes of the protein sequence](TBA), TBA , 2022 .
+Sharma R., Chandra N., Tsunoda T., and Sharma A., [RNAbind: Prediction of RNA-binding protein using evolutionary, syntactical and physicochemical attributes of the protein sequence](), TBA , 2022 .
 
