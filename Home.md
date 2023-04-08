@@ -15,6 +15,7 @@ Source code
 Usage:
 To install RBPbind on Windows/Ubuntu system
     Unpack: unzip RBPbind.zip
+
 Input 
     - Protein sequence
     - PSSM profile for the given sequence to be extracted by user using psiblast with nr database
