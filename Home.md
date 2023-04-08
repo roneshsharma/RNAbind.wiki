@@ -17,12 +17,10 @@ To install RBPbind on Windows/Ubuntu system
     Unpack: unzip RBPbind.zip
 
 Input 
+
     - Protein sequence
-
     - PSSM profile for the given sequence to be extracted by user using psiblast with nr database
-
     - HMM profile for the given sequence to be extracted by user using hhblits with uniprot20_2016_02 database
-
     - Spider2.hsa2, spider2.hsb2' and 'spider2.spd3' files to be extracted by user using SPIDER2 package available at https://apisz.sparks-lab.org:8443/downloads/Resource/Protein/2_Protein_local_structure_prediction/old_versions/SPIDER2-hse_local.tgz
 
 All the files above to be prepared and compiled as MATLAB struct file to run new query protein sequence in order to predict as RBP or non-RBP. Sample file  "Query_data.mat" is available for demonstration.
